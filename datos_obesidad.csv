@@ -1,0 +1,103 @@
+Genero,Edad,Altura,Peso,Actividad_Fisica:,Obesidad,Obesidad_Predicha
+Hombre,30,1.75,85.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,25,1.65,55.0,Ligera,Normal,Normal
+Hombre,40,1.8,95.0,Ninguna,Sobrepeso,Sobrepeso
+Mujer,35,1.6,70.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,25,1.75,68.0,Moderada,Normal,Normal
+Mujer,30,1.65,72.0,Ligera,Sobrepeso,Sobrepeso
+Hombre,40,1.8,95.0,Ninguna,Sobrepeso,Sobrepeso
+Mujer,22,1.6,50.0,Intensa,Normal,Normal
+Hombre,28,1.78,110.0,Moderada,Obesidad tipo I,Obesidad tipo I
+Mujer,35,1.55,85.0,Ligera,Obesidad tipo II,Obesidad tipo II
+Hombre,45,1.82,120.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,29,1.7,60.0,Moderada,Normal,Normal
+Hombre,33,1.68,78.0,Intensa,Sobrepeso,Sobrepeso
+Mujer,50,1.6,95.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,29,1.6,92.0,Ligera,Obesidad tipo II,Obesidad tipo II
+Hombre,34,1.74,88.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,40,1.57,98.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,31,1.8,77.0,Intensa,Normal,Normal
+Mujer,36,1.64,54.0,Intensa,Normal,Normal
+Hombre,28,1.75,68.0,Ligera,Normal,Normal
+Mujer,27,1.53,60.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,50,1.9,120.0,Ninguna,Obesidad tipo I,Obesidad tipo I
+Mujer,33,1.66,72.0,Ligera,Sobrepeso,Sobrepeso
+Hombre,39,1.7,65.0,Intensa,Normal,Normal
+Mujer,31,1.6,58.0,Moderada,Normal,Normal
+Hombre,41,1.82,134.0,Ligera,Obesidad tipo III,Obesidad tipo III
+Mujer,45,1.59,85.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Hombre,22,1.76,74.0,Intensa,Normal,Normal
+Mujer,48,1.65,97.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,37,1.78,90.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,24,1.62,49.0,Intensa,Normal,Normal
+Hombre,35,1.73,69.0,Intensa,Normal,Normal
+Mujer,39,1.55,92.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,26,1.8,85.0,Ligera,Sobrepeso,Sobrepeso
+Mujer,50,1.66,84.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Hombre,32,1.71,61.0,Intensa,Normal,Normal
+Mujer,38,1.64,77.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,44,1.88,140.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,29,1.56,54.0,Intensa,Normal,Normal
+Hombre,33,1.75,94.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Mujer,42,1.67,70.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,30,1.79,100.0,Ninguna,Obesidad tipo I,Obesidad tipo I
+Mujer,34,1.6,62.0,Moderada,Normal,Normal
+Hombre,28,1.7,55.0,Intensa,Normal,Normal
+Mujer,45,1.58,91.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,36,1.81,97.0,Ligera,Sobrepeso,Sobrepeso
+Mujer,27,1.54,48.0,Intensa,Normal,Normal
+Hombre,50,1.74,110.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,32,1.6,68.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,41,1.67,71.0,Ligera,Sobrepeso,Sobrepeso
+Mujer,37,1.63,64.0,Intensa,Normal,Normal
+Hombre,29,1.82,79.0,Intensa,Normal,Normal
+Mujer,40,1.55,95.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,31,1.77,72.0,Moderada,Normal,Normal
+Mujer,25,1.61,59.0,Intensa,Normal,Normal
+Hombre,46,1.8,115.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,28,1.57,66.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,39,1.85,89.0,Intensa,Sobrepeso,Sobrepeso
+Mujer,34,1.64,80.0,Ligera,Sobrepeso,Sobrepeso
+Hombre,27,1.73,64.0,Intensa,Normal,Normal
+Mujer,43,1.67,94.0,Ninguna,Obesidad tipo I,Obesidad tipo I
+Hombre,30,1.75,70.0,Intensa,Normal,Normal
+Mujer,36,1.6,88.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Hombre,38,1.78,86.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,22,1.52,50.0,Intensa,Normal,Normal
+Hombre,29,1.8,79.0,Moderada,Normal,Normal
+Mujer,47,1.62,102.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,26,1.69,58.0,Intensa,Normal,Normal
+Mujer,31,1.66,60.0,Ligera,Normal,Normal
+Hombre,44,1.83,108.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Mujer,35,1.6,78.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Hombre,33,1.76,84.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,30,1.59,52.0,Intensa,Normal,Normal
+Hombre,40,1.7,102.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,26,1.64,74.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,31,1.68,69.0,Intensa,Normal,Normal
+Mujer,42,1.55,86.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,28,1.72,91.0,Ligera,Obesidad tipo I,Obesidad tipo I
+Mujer,37,1.61,66.0,Moderada,Sobrepeso,Sobrepeso
+Hombre,36,1.8,130.0,Ninguna,Obesidad tipo III,Obesidad tipo III
+Mujer,24,1.57,62.0,Intensa,Sobrepeso,Sobrepeso
+Hombre,50,1.75,112.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,33,1.6,60.0,Moderada,Normal,Normal
+Hombre,27,1.74,76.0,Intensa,Sobrepeso,Sobrepeso
+Mujer,38,1.63,100.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,29,1.85,95.0,Intensa,Sobrepeso,Sobrepeso
+Mujer,36,1.59,72.0,Ligera,Sobrepeso,Sobrepeso
+Hombre,30,1.7,80.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,41,1.66,98.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Hombre,35,1.78,90.0,Intensa,Sobrepeso,Sobrepeso
+Mujer,27,1.54,58.0,Intensa,Normal,Normal
+Hombre,32,1.72,105.0,Ninguna,Obesidad tipo II,Obesidad tipo II
+Mujer,29,1.61,63.0,Moderada,Normal,Normal
+Hombre,20,1.55,68.0,Moderada,Sobrepeso,Sobrepeso
+Mujer,19,1.7,50.0,Ligera,Bajo peso,Bajo peso
+Hombre,25,1.85,62.0,Moderada,Bajo peso,Bajo peso
+Mujer,21,1.68,48.0,Ninguna,Bajo peso,Bajo peso
+Hombre,28,1.9,65.0,Intensa,Bajo peso,Bajo peso
+Hombre,34,1.24,23.0,Ninguna,Bajo peso,Bajo peso
+Hombre,34,1.24,23.0,Ninguna,Bajo peso,Bajo peso
+Mujer,34,1.24,23.0,Ninguna,Bajo peso,Bajo peso
+Hombre,19,1.22,23.0,Ninguna,,Bajo peso
